@@ -15,7 +15,7 @@
 
 ​Right now, AI is only missing two pieces: the remaining real-world data and full sensory perception of the outside world. Both are engineering problems that will likely be solved soon.
 
-​Humans, on the other hand, are stuck with what we have—at least for now. Our carbon-based, neuron-based architecture is functionally similar to weights, but trying to modify weights on a hard drive while it’s actively running is nearly impossible. Upgrading ourselves might eventually require halting bodily functions just to make edits. Worse, we still barely understand our own biology because it was never designed to be human-readable. We understand AI much faster because we invented its architecture ourselves.
+​Humans, on the other hand, are stuck with what we have—at least for now. Our carbon-based, neuron-based architecture is functionally similar to weights, but trying to modify weights on vram from the outside while it’s actively running is nearly impossible. Upgrading ourselves might eventually require halting bodily functions just to make edits. Worse, we still barely understand our own biology because it was never designed to be human-readable. We understand AI much faster because we invented its architecture ourselves.
 
 ​The Day the Separate Brains Merge
 ​Multimodal AI is getting close, but today’s models are still like separate brains stitched loosely together.
